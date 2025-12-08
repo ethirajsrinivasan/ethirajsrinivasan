@@ -1,5 +1,5 @@
 # Hi, I'm Ethiraj Srinivasan 👋
-[![Website](https://img.shields.io/badge/Website-ethigeek.com-0e76a8)](https://ethigeek.com)
+[![Website](https://img.shields.io/badge/Website-ethirajsrinivasan.com-0e76a8)](https://ethirajsrinivasan.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/ethirajsrinivasan)
 [![Medium](https://img.shields.io/badge/Medium-Read_Blog-000?style=flat&logo=medium)](https://medium.com/@ethigeek)
 [![Substack](https://img.shields.io/badge/Substack-Tech%20Traveler%20Wallet-orange?style=flat&logo=substack)](https://techtravelerwallet.substack.com)
@@ -15,7 +15,7 @@ Welcome! I’m an **Experienced Data Engineer** with over 10 years of expertise 
 - **Passionate Mentor:** Dedicated to guiding teams and driving continuous improvement in data engineering practices.
 
 ## 🌐 Website & Blog
-- **Portfolio:** [ethigeek.com](https://ethigeek.com) — Explore my projects, portfolio, and more.
+- **Portfolio:** [ethirajsrinivasan.com](https://ethirajsrinivasan.com) — Explore my projects, portfolio, and more.
 - **Medium Blog:** [medium.com/@ethigeek](https://medium.com/@ethigeek) — I share insights on engineering, finance, and travel, plus I’m an editor for technology articles on **ILLUMINATION**.
 - **Substack Newsletter:** [Tech Traveler Wallet](https://techtravelerwallet.substack.com) — Follow along for articles on tech, finance, and travel tips.
 
@@ -43,7 +43,7 @@ Here’s a quick overview of the tools and technologies I work with:
 ---
 
 ## 📬 Connect with Me
-- **Website:** [ethigeek.com](https://ethigeek.com)
+- **Website:** [ethirajsrinivasan.com](https://ethirajsrinivasan.com)
 - **LinkedIn:** [linkedin.com/in/ethirajsrinivasan](https://linkedin.com/in/ethirajsrinivasan)
 - **Medium:** [medium.com/@ethigeek](https://medium.com/@ethigeek)
 - **Substack:** [Tech Traveler Wallet](https://techtravelerwallet.substack.com)
