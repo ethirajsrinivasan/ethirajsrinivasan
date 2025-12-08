@@ -34,13 +34,6 @@ Here’s a quick overview of the tools and technologies I work with:
 
 ---
 
-## 📈 GitHub Stats & Activity
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ethirajsrinivasan&show_icons=true&theme=radical" alt="Ethiraj's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ethirajsrinivasan&layout=compact&theme=radical" alt="Top Languages" />
-</p>
-
----
 
 ## 📬 Connect with Me
 - **Website:** [ethirajsrinivasan.com](https://ethirajsrinivasan.com)
