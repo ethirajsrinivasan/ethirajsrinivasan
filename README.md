@@ -6,4 +6,4 @@ Consultant, Head of Data Engineering at Zgrow Solutions. Ex-Shopee, Singapore. M
 
 Engineer by craft. Founder by choice.
 
-[Website](https://ethirajsrinivasan.com) · [LinkedIn](https://www.linkedin.com/in/ethirajsrinivasan) · [Topmate](https://topmate.io/ethirajsrinivasan) · [Medium](https://medium.com/@ethigeek) · [Substack](https://techtravelerwallet.substack.com) · [X](https://x.com/iamethi)
+[Website](https://ethirajsrinivasan.com) · [LinkedIn](https://www.linkedin.com/in/ethirajsrinivasan) · [Topmate](https://topmate.io/ethirajsrinivasan) · [Medium](https://ethi.medium.com) · [Substack](https://techtravelerwallet.substack.com) · [X](https://x.com/iamethi)
